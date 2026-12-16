@@ -1,34 +1,30 @@
 # Project & Labour Dashboard
 
-Static dashboard (HTML, CSS, JavaScript, no build step) for projects, labours, materials, amount releases, salary, payment follow-ups and joiners/leavers.
+React (Vite) dashboard for projects, labours, materials, amount releases, salary, payment follow-ups and joiners/leavers. Roles: Supervisor, Admin, Super Admin.
 
-## Roles
+Live: https://kejit80888752.github.io/project-labour-dashboard/
 
-| Module | Supervisor | Admin | Super Admin |
-|---|:-:|:-:|:-:|
-| Dashboard (project-wise report, status overview) | yes | yes | yes |
-| Projects (view, set status, deadline/ETA, add labours and materials) | yes | view only | yes |
-| Create project | yes | - | yes |
-| Labours, Materials | yes | yes | yes |
-| Amount releases (approve / reject, new request) | - | yes | yes |
-| Salary calculation (days x daily rate), release | - | add entries | add, release |
-| Payment follow-ups (status, Excel/CSV download) | - | - | yes |
-| Joiners, leavers, relieving (add, remove, download) | - | - | yes |
-
-Use the role picker in the sidebar to switch roles.
-
-## Notes
-
-- **Demo only.** The role picker is not a login. Real sign-in needs a backend.
-- **Data** is stored in the browser (`localStorage`) and starts from sample data. Clearing site data resets it.
-- **Excel** downloads are CSV files, which Excel opens directly.
-- **Profit / loss** is shown as "Pending", since there is no standard project process yet.
-- **Sharing** payment sheets with people is manual: download and send.
+Demo accounts (password `demo123`): supervisor@demo.com, admin@demo.com, super@demo.com.
 
 ## Run locally
 
-Open `index.html` in a browser. No install needed.
+```bash
+npm install
+npm run dev
+```
 
-## Deploy
+## Build
 
-Hosted with GitHub Pages from the `main` branch root.
+```bash
+npm run build      # outputs to docs/ for GitHub Pages
+```
+
+GitHub Pages is set to serve the `main` branch, `/docs` folder.
+
+## Notes
+
+- Demo only: the login checks demo accounts in `src/data.js`. Real sign-in needs a backend.
+- Data is saved in the browser (localStorage). Clearing site data resets it to sample data.
+- Excel downloads are CSV files, which Excel opens directly.
+- Profit / loss is shown as "Pending" until a project process is defined.
+- Sharing payment sheets with people is manual (download or copy message).

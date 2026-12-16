@@ -1,29 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Project &amp; Labour Dashboard</title>
-<meta name="description" content="Project and labour dashboard: projects, labours, materials, accounts, salary, payments and staff, by role.">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<div class="app">
-  <aside class="side">
-    <div class="brand">Project &amp; Labour<small>Dashboard</small></div>
-    <div class="role">
-      <label for="role">Logged in as</label>
-      <select id="role">
-        <option value="supervisor">Supervisor</option>
-        <option value="admin">Admin</option>
-        <option value="super">Super Admin</option>
-      </select>
-    </div>
-    <nav id="nav"></nav>
-    <div class="side-foot">Demo role switch. Not a secure login.</div>
-  </aside>
-  <main id="main"></main>
-</div>
-<script src="app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Project and labour dashboard: projects, labours, materials, releases, salary, payments and staff." />
+    <title>Project &amp; Labour Dashboard</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
