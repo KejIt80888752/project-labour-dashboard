@@ -218,3 +218,20 @@ button{cursor:pointer}
   .topbar{padding:14px 16px}
   .hbar{grid-template-columns:110px 1fr 34px}
 }
+
+/* ---------- Settings ---------- */
+.you{display:inline-block;margin-left:8px;background:#eaf0ff;color:var(--blue);font-size:11px;font-weight:700;padding:2px 7px;border-radius:999px;vertical-align:middle}
+.small{font-size:12px}
+.toggle{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#f5f7fb;color:var(--ink2);padding:5px 11px 5px 7px;border-radius:999px;font-size:12.5px;font-weight:600}
+.toggle span{width:24px;height:14px;border-radius:999px;background:#cfd6e4;position:relative;display:inline-block}
+.toggle span::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:#fff;transition:left .15s}
+.toggle.on{background:#e6f6ed;color:var(--green);border-color:#bfe6cd}
+.toggle.on span{background:var(--green)}
+.toggle.on span::after{left:12px}
+.toggle:disabled{opacity:.5;cursor:not-allowed}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.matrix td{text-align:center}
+.matrix td:first-child{text-align:left}
+.matrix th:not(:first-child){text-align:center}
+.matrix td.yes{color:var(--green)}
+.matrix td.no{color:#b9c1d1}

@@ -9,6 +9,7 @@ import Resources from './pages/Resources.jsx'
 import Accounts from './pages/Accounts.jsx'
 import Payments from './pages/Payments.jsx'
 import Staff from './pages/Staff.jsx'
+import Settings from './pages/Settings.jsx'
 
 const PAGES = {
   dashboard: Dashboard,
@@ -19,6 +20,7 @@ const PAGES = {
   salary: () => <Accounts mode="salary" />,
   payments: Payments,
   staff: Staff,
+  settings: Settings,
 }
 
 function readHash() {

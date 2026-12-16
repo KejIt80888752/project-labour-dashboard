@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useState } from 'react'
 import { SAMPLE } from './data.js'
 
-const DB_KEY = 'pld.db.v2'
+const DB_KEY = 'pld.db.v3'
 const USER_KEY = 'pld.user.v2'
 
 const Ctx = createContext(null)

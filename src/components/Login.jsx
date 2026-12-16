@@ -1,10 +1,11 @@
 import { useState } from 'react'
-import { USERS, ROLE_LABEL } from '../data.js'
+import { ROLE_LABEL } from '../data.js'
 import { useStore } from '../store.jsx'
 import { Icon } from './ui.jsx'
 
 export default function Login() {
-  const { setUser } = useStore()
+  const { db, setUser } = useStore()
+  const users = db.users.filter((u) => u.active)
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
   const [show, setShow] = useState(false)
@@ -12,13 +13,13 @@ export default function Login() {
 
   const submit = (e) => {
     e.preventDefault()
-    const found = USERS.find((u) => u.email === email.trim().toLowerCase() && u.password === password)
+    const found = users.find((u) => u.email === email.trim().toLowerCase() && u.password === password)
     if (!found) {
       setError('Email or password is not correct.')
       return
     }
     setError('')
-    setUser({ email: found.email, name: found.name, role: found.role })
+    setUser({ id: found.id, email: found.email, name: found.name, role: found.role })
   }
 
   const fill = (u) => {
@@ -67,14 +68,14 @@ export default function Login() {
           <div className="demo">
             <div className="demo-t">Demo accounts</div>
             <div className="demo-grid">
-              {USERS.map((u) => (
+              {users.map((u) => (
                 <button key={u.email} type="button" className="demo-btn" onClick={() => fill(u)}>
                   <strong>{ROLE_LABEL[u.role]}</strong>
-                  <span>{u.name}</span>
+                  <span>{u.name} &middot; {u.designation}</span>
                 </button>
               ))}
             </div>
-            <div className="note">Password for every demo account: demo123</div>
+            <div className="note">Demo password for all accounts: demo123. Accounts are managed in Settings &amp; logins.</div>
           </div>
         </form>
       </main>

@@ -1,15 +1,19 @@
 // Sample data for the demo. Replace with the real source when the client shares it.
 export const STATUSES = ['Planning', 'In Progress', 'On Hold', 'Completed']
 
+// Login accounts (demo). Passwords are for the demo only.
 export const USERS = [
-  { email: 'supervisor@demo.com', password: 'demo123', name: 'Ravi Kumar', role: 'supervisor' },
-  { email: 'admin@demo.com', password: 'demo123', name: 'Priya Subramanian', role: 'admin' },
-  { email: 'super@demo.com', password: 'demo123', name: 'Arjun Mehta', role: 'super' },
+  { id: 'u1', name: 'Arjun Mehta', email: 'super@demo.com', password: 'demo123', role: 'super', designation: 'Owner / Super Admin', active: true },
+  { id: 'u2', name: 'Priya Subramanian', email: 'admin@demo.com', password: 'demo123', role: 'admin', designation: 'Accounts Admin', active: true },
+  { id: 'u3', name: 'Ravi Kumar', email: 'supervisor@demo.com', password: 'demo123', role: 'supervisor', designation: 'Site Supervisor', active: true },
+  { id: 'u4', name: 'Senthil Vel', email: 'senthil@demo.com', password: 'demo123', role: 'supervisor', designation: 'Site Supervisor', active: true },
+  { id: 'u5', name: 'Karthik Raja', email: 'karthik@demo.com', password: 'demo123', role: 'supervisor', designation: 'Site Supervisor', active: true },
 ]
 
 export const ROLE_LABEL = { supervisor: 'Supervisor', admin: 'Admin', super: 'Super Admin' }
 
 export const SAMPLE = {
+  users: USERS,
   projects: [
     { id: 'p1', name: 'Website Revamp', client: 'Acme Retail', supervisor: 'Ravi', status: 'In Progress', deadline: '2027-01-15', eta: '2027-01-10', hours: 240, progress: 60, labours: ['Arun', 'Vijay', 'Meena', 'Kumar', 'Priya', 'Suresh'], materials: ['Cement', 'Steel'] },
     { id: 'p2', name: 'Warehouse Build', client: 'Bluewave Logistics', supervisor: 'Senthil', status: 'Planning', deadline: '2027-03-01', eta: '2027-02-20', hours: 0, progress: 10, labours: ['Senthil', 'Ganesh', 'Lakshmi', 'Raja', 'Divya', 'Mohan'], materials: ['Bricks', 'Sand', 'Cement'] },
@@ -49,4 +53,5 @@ export const MODULES = [
   { id: 'salary', label: 'Salary', group: 'Finance', icon: 'calc', roles: ['admin', 'super'] },
   { id: 'payments', label: 'Payment follow-ups', group: 'Admin', icon: 'rupee', roles: ['super'] },
   { id: 'staff', label: 'Joiners & leavers', group: 'Admin', icon: 'user', roles: ['super'] },
+  { id: 'settings', label: 'Settings & logins', group: 'Admin', icon: 'gear', roles: ['super'] },
 ]
